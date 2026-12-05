@@ -9,3 +9,27 @@ for (let b = 0; b < Hadi.length; b++) {
     Amirhossin.push(Hadi[b] / 2);
 }
 console.log(Amirhossin);
+
+
+function checkNumber(number) {
+    if (number > 4) {
+        console.log("سلام");
+    } else if (number < 0) {
+        console.log("بک اند")
+    } else {
+        console.log("خداحافظ")
+    }
+}
+checkNumber(20);
+
+
+function checknum(num) {
+    if (num > 10) {
+        return "بزرگ تر";
+    } else if (num < 20) {
+        return "کوچک تر"
+    }
+}
+const e = checknum(60);
+console.log(e);
+
