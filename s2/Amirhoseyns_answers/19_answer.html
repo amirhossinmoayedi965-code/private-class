@@ -1,0 +1,162 @@
+<!-- تمرین اول: Flexbox -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="display: flex; flex-direction: column;">
+
+    <div style="display: flex; justify-content: space-between;">
+
+        <input type="text" placeholder="نام خود را وارد کنید">
+
+        <input type="date" placeholder="تاریخ مورد نظر را وارد کنید">
+
+        <input type="password" placeholder="رمز عبور خود را وارد کنید">
+
+    </div>
+
+    <div style="display: flex; justify-content: center; margin-top: 40px;">
+
+        <input type="email" placeholder="ایمیل خود را وارد کنید">
+
+    </div>
+
+</body>
+
+</html>
+<hr>
+<hr>
+<!-- تمرین دوم: Box-shadow and Text-shadow -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div style="display: flex;flex-direction: row;justify-content: space-between; align-items: center;">
+        <p
+            style="background-color: aqua; width: 80px; margin: 20px; padding: 40px; text-align: center;box-shadow: inset 8px 8px 20px gray;">
+            سلام</p>
+        <p
+            style="background-color: brown; width: 80px; margin: 20px; padding: 40px; text-align: center;box-shadow: inset 8px 8px 20px gray;">
+            خوش آمدید
+        </p>
+        <p
+            style="background-color: darkgreen; width: 80px; margin: 20px; padding: 40px; text-align: center;box-shadow: inset 8px 8px 20px gray;">
+            شماره
+            تلفن</p>
+    </div>
+    <div style="display: flex;flex-direction: row;justify-content: space-between;">
+        <p style="text-shadow: 5px 5px 10px rgb(255, 0, 0); font-size: 20px; font-weight: 100px;">رمز عبور</p>
+        <p style="text-shadow: 5px 5px 10px rgb(255, 0, 0);font-size: 20px; font-weight: 100px;">ایمیل</p>
+        <p style="text-shadow: 5px 5px 10px rgb(255, 0, 0);font-size: 20px; font-weight: 100px;">کد پستی</p>
+    </div>
+</body>
+
+</html>
+<hr>
+<hr>
+<!-- تمرین سوم: Css selectors -->
+
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <style>
+        .B {
+            color: #205a00;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #text {
+            background-color: darkcyan;
+            color: white;
+            font-size: 25px;
+            padding: 15px;
+        }
+
+        /* Element Selector */
+        p {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: lightgray;
+            padding: 30px;
+            margin: 30px;
+            font-size: 25px;
+            box-shadow: 5px 5px 10px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div style="display: flex; justify-content: space-around; align-items: center;">
+
+        <label class="B">Hello</label>
+
+        <label id="text">Welcome</label>
+
+    </div>
+
+    <p>طراحی سایت</p>
+
+</body>
+
+</html>
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+<hr>
+<!-- تمرین چهارم: Position -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div style="display: flex;justify-content: end; position: relative; flex-direction: column;">
+        <h1>BMW</h1>
+        <h2>BENZ</h2>
+    </div>
+
+    <div style="display: flex;flex-direction: column; justify-content: center;position: absolute;">
+        <h3>TOYOTA</h3>
+        <h4>Hyundai</h4>
+    </div>
+
+    <div style="display: flex;flex-direction: row;position: fixed;justify-content: right;">
+        <p>پتروشیمی</p>
+        <p>خرم آباد</p>
+    </div>
+
+    <div
+        style="display: flex;flex-direction: column-reverse;justify-content: center;align-items: center;position: sticky;">
+        <p>اراک</p>
+        <p>مهندس</p>
+    </div>
+</body>
+
+</html>
