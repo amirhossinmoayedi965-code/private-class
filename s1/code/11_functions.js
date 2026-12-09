@@ -47,3 +47,4 @@ showUser("Ahmadreza", "Taheri", 20);
 
 greetWithDefault();
 greetWithDefault("Ali");
+console.log(Math.max(10, 12, 23));
