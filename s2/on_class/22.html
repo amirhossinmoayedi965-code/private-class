@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="container">by</div>
+
+
+    <p id="P_1">سلام</p>
+    <p id="P_2">آموزش</p>
+    <p id="P_3">بک اند</p>
+
+    <script>
+        let S_var = document.getElementById("P_1");
+        console.log(S_var.textContent);
+        S_var.textContent = "خوبی";
+
+        let New = document.getElementsByTagName("p");
+        let Amir = ["amir", 1385, true,]
+        console.log(Amir[1])
+        for (let i = 0; i < Amir.length; i++) {
+            console.log(Amir[i]);
+        }
+        for (let i = 0; i < New.length; i++) {
+            console.log("..............")
+            console.log(New[i].textContent)
+            let a = New[i]
+            a.textContent = "ahmad"
+        }
+
+        let container = document.getElementById("container");
+        let p_1 = document.createElement("p");
+
+        p_1.textContent = "p-1 element"
+        container.appendChild(p_1)
+
+    </script>
+
+
+</body>
+
+</html>
