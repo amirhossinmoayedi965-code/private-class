@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="Amir"></div>
+
+    <script>
+        let system = document.getElementById("Amir");
+        let p_1 = document.createElement("p");
+        p_1.textContent = "Hello";
+
+        let p_2 = document.createElement("P");
+        p_2.textContent = "bye";
+
+        let p_3 = document.createElement("p");
+        p_3.textContent = "javascript";
+
+        let p_4 = document.createElement("p");
+        p_4.textContent = "SCANIA";
+
+        system.appendChild(p_1);
+        system.appendChild(p_2);
+        system.appendChild(p_3);
+        system.appendChild(p_4);
+
+        let Html = document.getElementsByTagName("P");
+
+        for (let b = 0; b < Html.length; b++) {
+            Html[b].textContent = "BACKEND";
+        }
+    </script>
+</body>
+
+</html>
+<hr>
+<hr>
+<hr>
+<hr>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="element">سلام حالت چطوره</p>
+
+    <script>
+        let boy = document.getElementById("element");
+
+        boy.style.color = "white";
+        boy.style.backgroundColor = "Green";
+        boy.style.boxShadow = "10px,10px,12px,gray";
+        boy.style.padding = "40px";
+        boy.style.textAlign = "right";
+    </script>
+</body>
+
+</html>
