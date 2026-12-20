@@ -7,36 +7,38 @@
     <title>Document</title>
 </head>
 
-<body>
-
-    <div id="parent"></div>
-
-    <script>
-        let parent = document.getElementById("parent");
-
-        let p1 = document.createElement("p");
-        p1.textContent = "Amir";
-
-        let p2 = document.createElement("p");
-        p2.textContent = "آموزش";
-
-        let p3 = document.createElement("p");
-        p3.textContent = "Backend";
 
 
-        parent.appendChild(p1);
-        parent.appendChild(p2);
-        parent.appendChild(p3);
+<div id="parent"></div>
 
-        let New = document.getElementsByTagName("p");
+<script>
+    let parent = document.getElementById("parent");
+
+    let p1 = document.createElement("p");
+    p1.textContent = "Amir";
+
+    let p2 = document.createElement("p");
+    p2.textContent = "آموزش";
+
+    let p3 = document.createElement("p");
+    p3.textContent = "Backend";
 
 
-        for (let X = 0; X < New.length; X++) {
-            New[X].textContent = "Hello js";
-        }
+    parent.appendChild(p1);
+    parent.appendChild(p2);
+    parent.appendChild(p3);
 
-    </script>
+    let New = document.getElementsByTagName("p");
 
-</body>
+    let Z = document.createElement("body");
+    Z.appendChild(parent);
+
+    for (let X = 0; X < New.length; X++) {
+        New[X].textContent = "Hello js";
+    }
+
+</script>
+
+
 
 </html>
