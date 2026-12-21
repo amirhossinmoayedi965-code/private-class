@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .aaaa {
+        display: flex;
+        gap: 5;
+        background-color: aquamarine;
+      }
+
+      .red-class {
+        background-color: brown;
+        border: 9px solid red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="div-1" class="aaaa">
+        <p class="red-class" style="background-color: blue">Hello</p>
+        <p>My User</p>
+      </div>
+      <div id="div-2" class="aaaa">
+        <p>About</p>
+        <p class="red-class">Home</p>
+        <p>Contact</p>
+      </div>
+    </div>
+    <script>
+      let container = document.getElementById("container");
+      let div_1 = document.getElementById("div-1");
+      let div_2 = document.getElementById("div-2");
+
+      container.style.display = "flex";
+      container.style.justifyContent = "space-between";
+      container.style.backgroundColor = "greenyellow";
+      container.style.padding = "5px";
+    </script>
+  </body>
+</html>
