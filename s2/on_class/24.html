@@ -1,57 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-        .AmirHossin {
-            background-color: rgb(3, 232, 121);
-            border-color: azure;
-            padding: 6px;
-            margin: 6px;
-            box-shadow: 10px 10px 10px red;
-        }
+      .AmirHossin {
+        background-color: rgb(3, 232, 121);
+        border-color: azure;
+        padding: 6px;
+        margin: 6px;
+        box-shadow: 10px 10px 10px red;
+      }
 
-        .Hadi {
-            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-            display: flex;
-            position: relative;
-        }
+      .Hadi {
+        font-family:
+          "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        display: flex;
+        position: relative;
+      }
 
-        .div-class {
-            display: flex;
-            gap: 10px;
-            justify-content: space-between;
-            padding: 10px;
-        }
+      .div-class {
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        justify-content: space-between;
+        padding: 10px;
+      }
     </style>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <div id="container">
-        <div id="div-1 ">
-            <p>Hello My User</p>
-        </div>
-        <div id="div-2">
-            <p class="AmirHossin">About</p>
-            <p>Home</p>
-            <p class="AmirHossin">Contact</p>
-        </div>
+      <div id="div-1">
+        <p>Hello</p>
+        <p>My User</p>
+      </div>
+      <div id="div-2">
+        <p>About</p>
+        <p>Home</p>
+        <p>Contact</p>
+      </div>
     </div>
     <script>
-        let container = document.getElementById("container");
-        let div_1 = document.getElementById("div-1");
-        let div_2 = document.getElementById("div-2");
+      let container = document.getElementById("container");
+      let div_1 = document.getElementById("div-1");
+      let div_2 = document.getElementById("div-2");
 
-        container.classList.add("div-class");
-        div_1.classList.add("div-class");
-        div_2.classList.add("div-class");
-
-
+      container.classList.add("div-class");
+      div_1.classList.add("div-class");
+      div_2.classList.add("div-class");
     </script>
-</body>
-
+  </body>
 </html>
