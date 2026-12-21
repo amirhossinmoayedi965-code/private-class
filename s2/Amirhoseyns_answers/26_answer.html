@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="FrontEnd">
+    <script>
+        let Hadi = document.getElementById("FrontEnd");
+
+        let div_1 = document.createElement("div");
+        div_1.textContent = "js";
+        let div_2 = document.createElement("div");
+        div_2.textContent = "مسلم";
+
+        Hadi.appendChild(div_1);
+        Hadi.appendChild(div_2);
+
+        let b = document.getElementsByTagName("div");
+        for (let C = 0; C < b.length; C++) {
+            b[C].textContent = "Website Design"
+
+            b[C].style.color = "red";
+            b[C].style.backgroundColor = "gray";
+
+        }
+
+    </script>
+</body>
+
+</html>
