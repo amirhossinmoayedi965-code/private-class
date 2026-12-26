@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Amirhossin {
+            display: flex;
+            flex-direction: row;
+            background-color: aqua;
+            font-weight: 100;
+        }
+
+        .Narges {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            color: brown;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .Ali {
+            display: flex;
+            flex-direction: column-reverse;
+            justify-content: flex-start;
+            box-shadow: 6px 8px 10px gray;
+        }
+
+        .FB {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .div-class {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            box-shadow: 10px 10px 8px saddlebrown;
+            background-color: burlywood;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-weight: 200;
+            gap: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="System">
+        <p>سلام</p>
+        <p>ege</p>
+        <p>آموزش</p>
+        <p class="Amirhossin">Website Design</p>
+        <div id="div_1">
+            <p class="Narges">new</p>
+            <p>frontend</p>
+            <p>backend</p>
+            <p class="FB">ah</p>
+            <p>nr</p>
+        </div>
+        <div id="div_2">
+            <p>red</p>
+            <p class="Ali">yello</p>
+            <p>green</p>
+            <p>blue</p>
+        </div>
+
+    </div>
+    <script>
+        let Moayedi = document.getElementById("System");
+        let div_1 = document.getElementById("div-1");
+        let div_2 = document.getElementById("div-2");
+        System.classList.add("div-class");
+        div_1.classList.add("div-class");
+        div_2.classList.add("div-class");
+    </script>
+</body>
+
+</html>
