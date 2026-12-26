@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body id="Backend">
+    <script>
+        let SCANIA = document.getElementById("Backend");
+
+        let div = document.createElement("div");
+        SCANIA.appendChild(div);
+
+        let p_1 = document.createElement("p");
+        let p_2 = document.createElement("p");
+        let p_3 = document.createElement("p");
+        p_1.textContent = "HTML";
+        p_2.textContent = "Frontend";
+        p_3.textContent = "Backend"
+        div.appendChild(p_1);
+        div.appendChild(p_2);
+        div.appendChild(p_3);
+
+        div.style.display = "flex";
+        div.style.flexDirection = "row";
+        div.style.justifyContent = "center";
+        div.style.gap = "10px";
+
+        let h = document.getElementsByTagName("p");
+        for (let N = 0; N < h.length; N++) {
+            h[N].style.color = "black";
+            h[N].style.borderRadius = "20px";
+            h[N].style.border = "4px solid purple";
+            h[N].style.padding = "20px"
+        }
+    </script>
+</body>
+
+</html>
